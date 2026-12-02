@@ -14,8 +14,8 @@ DAYFORM Athletics is a **hypothetical** U.S. athleisure brand that targets Gen Z
 
 This was a team project. My contributions:
 
-- **Took an active part in every stage of the team's work and attended every meeting.** This included deciding how to design the questionnaire and revising the survey questions through several rounds.
-- **Recruited respondents** by sharing the team's survey link with friends. The Sawtooth Discover survey itself was built and launched by teammate Minnie Zhang after the team agreed on its design.
+- **Took an active part in every stage of the team's work and attended every meeting.** This included the team's discussions on questionnaire design and several rounds of revisions to the survey questions.
+- **Recruited respondents** by sharing the team's survey link with friends.
 - **Presented slide 4, *Research Objectives & Study Design*,** in the final presentation.
 
 ## Study design
@@ -28,7 +28,7 @@ This was a team project. My contributions:
 | **Scenario** | The same $100 athleisure cart, before discounts, shipping and tax. Brand, quality, sizes and colors are held constant. |
 | **Tasks** | 10 choice tasks per respondent, each with 3 offers plus "None of these" |
 
-**Attributes and levels (7):**
+**Attributes and levels (7, chosen jointly by the team):**
 
 | Attribute | Levels |
 |---|---|
