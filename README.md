@@ -12,19 +12,15 @@ DAYFORM Athletics is a **hypothetical** U.S. athleisure brand that targets Gen Z
 
 ### My role (Kiki Huang)
 
-This was a team project. My contributions:
-
-- **Took an active part in every stage of the team's work and attended every meeting.** This included the team's discussions on questionnaire design and several rounds of revisions to the survey questions.
-- **Recruited respondents** by sharing the team's survey link with friends.
-- **Presented slide 4, *Research Objectives & Study Design*,** in the final presentation.
+This was a six-person team project. I contributed to questionnaire design discussions and multiple rounds of survey revisions, including clarifying the shopping scenario and simplifying attribute-level descriptions. I also recruited respondents by sharing the survey with friends and presented the research objectives and conjoint study design in the final presentation.
 
 ## Study design
 
 | | |
 |---|---|
 | **Method** | Choice-based conjoint (Sawtooth Discover) |
-| **Target** | U.S. Gen Z (18–29) who shop athleisure on TikTok LIVE |
-| **Sample** | 33 respondents in the CBC analysis (stated-preference survey) |
+| **Target** | U.S. Gen Z consumers aged 18–29, with a focus on potential athleisure shoppers on TikTok LIVE |
+| **Sample** | 33 respondents recruited primarily from USC Marshall, with some from other universities. All responses were included in the CBC analysis. |
 | **Scenario** | The same $100 athleisure cart, before discounts, shipping and tax. Brand, quality, sizes and colors are held constant. |
 | **Tasks** | 10 choice tasks per respondent, each with 3 offers plus "None of these" |
 
@@ -56,16 +52,18 @@ This was a team project. My contributions:
 | Product presentation | 8.2% |
 | Offer ends | 6.9% |
 
-- **Commercial terms dominate.** Promotion, returns and shipping together make up **62.2%** of importance. Returns plus shipping alone (32.3%) slightly exceed promotion (30.0%).
-- **Free returns beat a deeper discount.** Moving from no returns to free 30-day returns adds **+123.8** utility points. Moving from 10% off to 25% off adds **+93.8**, and switching from $4.99 to free shipping adds **+90.4**.
-- **Social proof plateaus.** Going from 20 to 70 viewers adds +67.6, but 70 to 200 viewers is a near-tie (−2.4).
-- **Expert hosts, low pressure.** A fitness professional is the preferred host (+18.5), and a 10-minute countdown scores below an offer that lasts until the livestream ends.
+- **Commercial terms account for most measured importance.** Promotion, returns, and shipping together account for **62.2%** of attribute importance within the tested design. Returns and shipping combined account for 32.3%, compared with 30.0% for promotion. Percentages are calculated using unrounded values.
+- **The tested return-policy upgrade produces the largest estimated utility gain among these comparisons.** Moving from no returns to free 30-day returns adds **123.8** utility points, compared with **93.8** for increasing the discount from 10% to 25%, and **90.4** for switching from $4.99 shipping to free shipping.
+- **70 and 200 viewers have similar mean utilities.** Moving from 20 to 70 viewers adds 67.6 utility points, while moving from 70 to 200 changes utility by −2.4 points. This does not establish a general audience-size plateau.
+- **Fitness professionals have the highest mean host utility.** Offers lasting until livestream end also score higher on average than 10-minute offers. These rankings are descriptive; pairwise statistical significance was not established.
 
 ### Recommended LIVE offer to pilot
 
-25% off · Styling & sizing Q&A · Fitness-professional host · ~70 viewers · Free shipping · Free 30-day returns · Offer ends at livestream end
+25% off · Styling & sizing Q&A · Fitness-professional host · Free shipping · Free 30-day returns · Offer ends at livestream end
 
-This offer combines the highest mean-utility level of each attribute. It is not a simulated choice share or a profit optimum, and near-ties should be tested.
+This offer combines the highest mean-utility level of each brand-controlled attribute. It is not a simulated choice share or a profit optimum, and near-ties should be tested.
+
+Viewer count was a contextual attribute: 70 viewers had the highest mean utility, but its score was close to 200 viewers and should not be treated as an audience-size target.
 
 ![Recommendations](docs/slides/slide12.png)
 
@@ -88,4 +86,4 @@ This offer combines the highest mean-utility level of each attribute. It is not 
 
 ---
 
-*DAYFORM Athletics is a fictional brand created for a course project. The TikTok LIVE screenshot on slide 3 comes from @halara.everyday's public livestream, cited in the deck's references, and is used for educational purposes only.*
+*DAYFORM Athletics is a fictional brand created for a course project. Slide 3 includes a TikTok LIVE screenshot from @halara.everyday and a DAYFORM concept mockup created by Group D. Source attribution is provided in the deck.*
